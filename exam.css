@@ -64,11 +64,11 @@ i:hover {
 .w-50 {
     width: 50%;
 }
-@media(max-width: 768px){
-    .flex{
-        flex-direction: column;
-    }
-}   
+
+.hl{
+    color: #EA5501;
+}
+  
 .w-50 ul {
     list-style: none;
 }
@@ -164,6 +164,7 @@ i:hover {
     margin-top: 70px;
     margin-left: -30px;
 }
+
 
 .w-25 {
     width: 25%;
